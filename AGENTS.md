@@ -15,6 +15,10 @@
   versioned registration API described in `docs/TECHNICAL.md`; avoid core feature-name switches.
 - Forever uses its Camelot TOC; list features there only after checking their client
   compatibility, since Retail feature and Settings APIs may not be available.
+- Never edit the files of another add-on. An override is a feature of its own, with its own
+  checkbox on the page of that add-on. Without a clean hook that lasts, leave it and say so.
+- A feature that is switched on but cannot act tells the player. Failing silently looks like
+  working until it has cost them something.
 - Prefer native APIs and maintained upstream extension points. OPie is a separately
   authorized, anchor-checked internal adapter; that authorization does not extend
   private hooks to unrelated add-ons. Never copy third-party proprietary code/assets.
